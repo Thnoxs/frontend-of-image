@@ -13,7 +13,7 @@ export default function App() {
     e.preventDefault();
     setInfo({ ...info, loading: true, message: "Uploading...🚀" });
     try {
-      const req = await fetch(`http://localhost:3000/`, {
+      const req = await fetch(`https://i-299w.onrender.com`, {
         method: "POST",
         body: data,
       });
@@ -50,7 +50,7 @@ export default function App() {
           />
           <input type="submit" className="bg-sky-500 px-5 py-2" />
         </form>
-        <div className="mt-10">{info.id !== null && <h1>{`http://localhost:3000/image/${info.id}`}</h1>}</div>
+        <div className="mt-10">{info.id !== null && <h1>{`https://i-299w.onrender.com/image/${info.id}`}</h1>}</div>
       </section>
     </main>
   );
